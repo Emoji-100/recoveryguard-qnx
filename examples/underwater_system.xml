@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<SLM:system xmlns:SLM="SLM">
+
+    <SLM:component name="sensor_service">
+        <SLM:command>/bin/sensor_service</SLM:command>
+        <SLM:repair backoff="2">restart</SLM:repair>
+    </SLM:component>
+
+    <SLM:component name="navigation_service">
+        <SLM:command>/bin/navigation_service</SLM:command>
+
+        <SLM:depend state="session">
+            sensor_service
+        </SLM:depend>
+
+        <SLM:repair>restart</SLM:repair>
+    </SLM:component>
+
+    <SLM:component name="mission_controller">
+        <SLM:command>/bin/mission_controller</SLM:command>
+
+        <SLM:depend state="session">
+            navigation_service
+        </SLM:depend>
+
+        <SLM:repair>restart</SLM:repair>
+    </SLM:component>
+
+    <SLM:component name="motor_controller">
+        <SLM:command>/bin/motor_controller</SLM:command>
+
+        <SLM:depend state="session">
+            mission_controller
+        </SLM:depend>
+
+        <SLM:repair>restart</SLM:repair>
+    </SLM:component>
+
+    <SLM:component name="telemetry_service">
+        <SLM:command>/bin/telemetry_service</SLM:command>
+
+        <SLM:depend state="stateless">
+            sensor_service
+        </SLM:depend>
+
+        <SLM:repair>restart</SLM:repair>
+    </SLM:component>
+
+</SLM:system>

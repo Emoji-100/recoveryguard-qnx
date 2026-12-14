@@ -1,0 +1,92 @@
+slm: [COMMAND] startup 'all'
+slm: Component 'sensor_service': Mark active
+slm: Component 'navigation_service': Mark active
+slm: Component 'mission_controller': Mark active
+slm: Component 'motor_controller': Mark active
+slm: Component 'telemetry_service': Mark active
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'navigation_service'
+slm: [START] Component 'telemetry_service'
+RecoveryGuard service started. PID: 1343513
+slm: [START] CompRecoveryGuard service started. PID: 1343514
+onent 'mission_controller'
+RecoveryGuard service started. PID: 1343515
+slm: [START] Component 'motor_controller'
+RecoveryGuard service started. PID: 1343516
+RecoveryGuard service started. PID: 1343517
+slm: [DEATH] Component 'sensor_service'
+slm: Component 'sensor_service' (pid 1343513) terminated by uncaught signal 9
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'navigation_service'
+slm: [STOP] Component 'mission_controller'
+slm: [STOP] Component 'motor_controller'
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'navigation_service'
+slm: [STOP] Component 'mission_controller'
+slm: [STOP] Component 'motor_controller'
+slm: [DEATH] Component 'motor_controller'
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'navigation_service'
+slm: [STOP] Component 'mission_controller'
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'navigation_service'
+slm: [STOP] Component 'mission_controller'
+slm: [DEATH] Component 'mission_controller'
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'navigation_service'
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'navigation_service'
+slm: [DEATH] Component 'navigation_service'
+slm: [STOP] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'navigation_service'
+RecoveryGuard service started. PID: 1392665
+slm: [START] Component 'mission_controller'
+RecoveryGuard service started. PID: 1392666
+slm: [START] Component 'motor_controller'
+RecoveryGuard service started. PID: 1392668
+RecoveryGuard service started. PID: 1392669
+slm: [COMMAND] stop 'all'
+slm: Component 'telemetry_service': Mark inactive (stop command)
+slm: Component 'motor_controller': Mark inactive (stop command)
+slm: Component 'mission_controller': Mark inactive (stop command)
+slm: Component 'navigation_service': Mark inactive (stop command)
+slm: Component 'sensor_service': Mark inactive (stop command)
+slm: [STOP] Component 'motor_controller'
+slm: [STOP] Component 'mission_controller'
+slm: [STOP] Component 'navigation_service'
+slm: [STOP] Component 'sensor_service'
+slm: [DEATH] Component 'motor_controller'
+slm: [STOP] Component 'mission_controller'
+slm: [STOP] Component 'navigation_service'
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'mission_controller'
+slm: [DEATH] Component 'mission_controller'
+slm: [STOP] Component 'navigation_service'
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'navigation_service'
+slm: [DEATH] Component 'navigation_service'
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'sensor_service'
+slm: [DEATH] Component 'sensor_service'
+slm: [COMMAND] shutdown 'all'

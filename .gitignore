@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Development tools
+.agents/
+.vscode/
+.idea/
+
+# Backup files
+*_backup.py
+
+# Generated reports
+reports/
+
+# Credentials and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.zip
+.DS_Store
+Thumbs.db

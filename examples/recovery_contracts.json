@@ -1,0 +1,34 @@
+{
+    "system": "Autonomous Underwater Vehicle",
+    "version": "1.0",
+    "contracts": [
+        {
+            "id": "REQ-001",
+            "description": "Telemetry must not restart when the sensor service fails.",
+            "scenario": "sensor_service",
+            "type": "must_not_restart",
+            "target": "telemetry_service"
+        },
+        {
+            "id": "REQ-002",
+            "description": "Motor controller must restart when mission controller fails.",
+            "scenario": "mission_controller",
+            "type": "must_restart",
+            "target": "motor_controller"
+        },
+        {
+            "id": "REQ-003",
+            "description": "No single failure should restart more than 60% of the system.",
+            "scenario": "*",
+            "type": "max_restart_percentage",
+            "threshold": 60
+        },
+        {
+            "id": "REQ-004",
+            "description": "Telemetry should have no modeled functional risk during sensor failure.",
+            "scenario": "sensor_service",
+            "type": "no_functional_risk",
+            "target": "telemetry_service"
+        }
+    ]
+}

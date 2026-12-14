@@ -1,0 +1,5 @@
+sensor_service      /data/recoveryguard/sensor_service      ACTIVE    INITIALIZED  1392665
+navigation_service  /data/recoveryguard/navigation_service  ACTIVE    INITIALIZED  1392666
+mission_controller  /data/recoveryguard/mission_controller  ACTIVE    INITIALIZED  1392668
+motor_controller    /data/recoveryguard/motor_controller    ACTIVE    INITIALIZED  1392669
+telemetry_service   /data/recoveryguard/telemetry_service   ACTIVE    INITIALIZED  1343515

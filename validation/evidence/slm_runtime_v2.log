@@ -1,0 +1,48 @@
+slm: [COMMAND] startup 'all'
+slm: Component 'sensor_service': Mark active
+slm: Component 'navigation_service': Mark active
+slm: Component 'mission_controller': Mark active
+slm: Component 'motor_controller': Mark active
+slm: Component 'telemetry_service': Mark active
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'navigation_service'
+RecoveryGuard service started. PID: 1536026
+slm: [START] Component 'telemetry_service'
+slm: [START] Component RecoveryGuard service started. PID: 1536028
+'mission_controller'
+sRecoveryGuard service started. PID: 1536029
+lm: [START] Component 'motor_controller'
+RecoveryGuard service started. PID: 1536030
+RecoveryGuard service started. PID: 1536031
+slm: [DEATH] Component 'sensor_service'
+slm: Component 'sensor_service' (pid 1536026) terminated by uncaught signal 9
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'navigation_service'
+slm: [STOP] Component 'sensor_service'
+slm: [STOP] Component 'navigation_service'
+slm: [DEATH] Component 'navigation_service'
+slm: [STOP] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'sensor_service'
+slm: [START] Component 'navigation_service'
+RecoveryGuard service started. PID: 1654810
+RecoveryGuard service started. PID: 1654811
